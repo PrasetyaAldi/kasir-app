@@ -1,0 +1,12 @@
+{
+    "name": "Kasir App",
+    "short_name": "Kasir",
+    "start_url": ".",
+    "display": "standalone",
+    "background_color": "#F8F9FA",
+    "theme_color": "#1A73E8",
+    "description": "Flutter Point of Sale Application",
+    "orientation": "portrait-primary",
+    "prefer_related_applications": false,
+    "icons": []
+}

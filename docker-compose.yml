@@ -1,0 +1,16 @@
+version: '3.8'
+
+services:
+  app:
+    build: .
+    volumes:
+      - .:/app
+      - pub_cache:/root/.pub-cache
+    ports:
+      - "3001:3001"
+    working_dir: /app
+    stdin_open: true
+    tty: true
+
+volumes:
+  pub_cache:
